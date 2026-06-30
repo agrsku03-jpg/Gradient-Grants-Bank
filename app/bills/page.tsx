@@ -1,0 +1,2 @@
+import { AppPage } from '@/components/AppPage';
+export default function Page(){return <AppPage title="Bill Payments" subtitle="Schedule fictional utilities, rent, and subscription payments."><div className="grid gap-5 md:grid-cols-3">{['Metro Utilities','Northstar Rent','Cloud Fitness'].map((b,i)=><div className="glass rounded-3xl p-6" key={b}><h2 className="font-black">{b}</h2><p className="my-4 text-3xl font-black">${[142,2200,39][i]}</p><button className="btn-primary w-full">Pay demo bill</button></div>)}</div></AppPage>}

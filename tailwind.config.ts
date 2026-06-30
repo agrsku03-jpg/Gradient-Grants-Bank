@@ -1,0 +1,3 @@
+import type { Config } from 'tailwindcss';
+const config: Config = { darkMode: 'class', content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}', './lib/**/*.{ts,tsx}'], theme: { extend: { colors: { bank: { navy: '#0f172a', blue: '#2563eb', cyan: '#06b6d4', emerald: '#10b981' } }, boxShadow: { glow: '0 24px 80px rgba(37,99,235,.25)' }, animation: { float: 'float 7s ease-in-out infinite', 'fade-up': 'fadeUp .7s ease-out both' }, keyframes: { float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-14px)' } }, fadeUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } } } } }, plugins: [] };
+export default config;
