@@ -1,0 +1,2 @@
+import { AppPage } from '@/components/AppPage';import { CashflowChart, SpendingChart } from '@/components/Charts';
+export default function Page(){return <AppPage title="Spending Analytics" subtitle="Interactive charts show fictional spending categories and cash flow trends."><div className="grid gap-6 lg:grid-cols-2"><div className="glass rounded-3xl p-6"><h2 className="font-black">Category trends</h2><SpendingChart/></div><div className="glass rounded-3xl p-6"><h2 className="font-black">Bill and dining cashflow</h2><CashflowChart/></div></div></AppPage>}
